@@ -1,4 +1,4 @@
-# Claude 용어 사전 (Claude Glossary)
+# Claude 용어 사전 (Claude Terms)
 
 > 클로드(Claude)와 클로드 코드(Claude Code)를 쓰다 보면 나오는 말들 —
 > **스킬, MCP, 훅, 서브에이전트, 워크플로우…** — 을 쉬운 말로 정리한 사전입니다.
